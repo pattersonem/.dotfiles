@@ -1,0 +1,8 @@
+{
+    "default_project_location": "~/Documents",
+    "jobs_tab_visibility": "shown",
+    "rmd_viewer_type": "pane",
+    "initial_working_directory": "~",
+    "editor_keybindings": "vim",
+    "posix_terminal_shell": "bash"
+}
