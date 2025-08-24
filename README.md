@@ -38,3 +38,10 @@ cd stow-2.4.1
 make install
 stow --version
 ```
+
+Getting other prerequisites
+---------------------------
+
+Notes and scripts for installing tools that use these dotfiles can be
+found in the `setup` folder.
+
